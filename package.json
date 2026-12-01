@@ -47,7 +47,7 @@
     "cheerio": "1.2.0",
     "playwright": "1.64.0",
     "thu-learn-lib": "4.2.6",
-    "tough-cookie": "6.0.2",
+    "tough-cookie": "6.1.0",
     "zod": "4.6.5"
   },
   "devDependencies": {
